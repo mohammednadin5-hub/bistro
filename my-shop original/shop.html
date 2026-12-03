@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop — Kim's Bistro</title>
+  <meta name="description" content="Check out our affordable meals, served with love.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo">Kim's Bistro</a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="shop.html" aria-current="page">Shop</a>
+        <a href="index.html#about">About</a>
+      </nav>
+      <button class="cart-btn" data-cart-open aria-label="Open cart">
+        Cart <span class="badge" data-cart-count>0</span>
+      </button>
+    </div>
+  </header>
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <h1>All Meals</h1>
+        <p class="lead">Every meal we serve, all in one place.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="toolbar">
+          <div class="chips" id="filters"></div>
+          <div class="toolbar-right">
+            <input type="search" id="search" placeholder="Search products…"
+              aria-label="Search products">
+            <select id="sort" aria-label="Sort products">
+              <option value="featured">Featured</option>
+              <option value="price-asc">Price: low to high</option>
+              <option value="price-desc">Price: high to low</option>
+              <option value="name">Name A–Z</option>
+            </select>
+          </div>
+        </div>
+        <p class="result-count" id="result-count"></p>
+        <div class="grid" id="product-grid"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-details">
+        <p><strong>Phone</strong><span>054 550 4066</span></p>
+        <p><strong>Hours</strong><span>Every day, 10am–7pm</span></p>
+        <p><strong>Snapchat</strong><span>kimfatash</span></p>
+        <p><strong>TikTok</strong><span>@kimsbistrof</span></p>
+      </div>
+      <p>&copy; <span id="year"></span> Kim's Bistro. All rights reserved.
+      </p>
+    </div>
+  </footer>
+  <!-- Cart drawer -->
+  <div class="overlay" data-cart-close></div>
+  <aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping
+cart">
+    <div class="cart-head">
+      <h2>Your cart</h2>
+      <button class="icon-btn" data-cart-close aria-label="Close
+cart">✕</button>
+    </div>
+    <ul class="cart-items" id="cart-items"></ul>
+    <div class="cart-foot">
+      <p class="delivery-message" id="delivery-message" role="status" aria-live="polite"></p>
+      <div class="delivery-progress" id="delivery-progress" role="progressbar"
+        aria-label="Progress toward free delivery" aria-valuemin="0"
+        aria-valuemax="500" aria-valuenow="0">
+        <div class="delivery-progress-fill" id="delivery-progress-fill"></div>
+      </div>
+      <div class="cart-total"><span>Total</span><strong id="cart-total">0.00GHC</strong></div>
+      <button class="btn btn-block" data-checkout>Checkout</button>
+    </div>
+  </aside>
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>
